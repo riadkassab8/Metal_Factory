@@ -1,0 +1,26 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "pe-h4mZsjvIEBHaRd95r9"
+uri = "file://artifacts/steel-factory/public/images/hero-steel.jpg"
+type = "image"
+title = "steel factory molten metal industrial manufacturing"
+
+[[outputs]]
+id = "H-U4PdZB_drzsoT3ShvyL"
+uri = "file://artifacts/steel-factory/public/images/steel-products.jpg"
+type = "image"
+title = "steel rebars beams construction material"
+
+[[outputs]]
+id = "YD7czV7aFUseM_NF-hOs3"
+uri = "file://artifacts/steel-factory/public/images/steel-project.jpg"
+type = "image"
+title = "skyscraper steel structure construction sunset"
+
+[[outputs]]
+id = "Ahtao3ad-BuczchOflfTX"
+uri = "file://artifacts/steel-factory/public/images/steel-workers.jpg"
+type = "image"
+title = "engineers construction workers in steel factory"
