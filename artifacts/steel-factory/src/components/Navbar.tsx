@@ -15,7 +15,7 @@ export default function Navbar() {
           <div className="w-10 h-10 bg-primary flex items-center justify-center rounded-sm">
             <span className="text-primary-foreground font-black text-xl tracking-tighter">F</span>
           </div>
-          <span className="font-black text-2xl tracking-tight hidden sm:block">فولاذ المستقبل</span>
+          <span className="font-black text-lg sm:text-2xl tracking-tight whitespace-nowrap">فولاذ المستقبل</span>
         </div>
 
         {/* Desktop Menu */}
